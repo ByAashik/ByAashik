@@ -1,16 +1,26 @@
-## Hi there 👋
+# Aashik Pandit (`ByAashik`)
 
-<!--
-**ByAashik/ByAashik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **AI Engineer** focused on building practical AI systems, reliable data pipelines, and production-ready backends with **Python**.
 
-Here are some ideas to get you started:
+I learn by building—turning concepts directly into working APIs, modular tools, and clean code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm Doing Right Now
+- **Python Backend Engineering**: Building typed, validated REST APIs using **FastAPI** and **Pydantic**.
+- **Modern Python Tooling**: Managing environments, formatting, and workflows with **`uv`**, **Ruff**, and **Git**.
+- **Path to AI Engineering**: Moving step by step from core Python APIs into applied AI, automation, and intelligent systems.
+
+---
+
+### Stack
+- **Core**: Python
+- **Backend & Validation**: FastAPI, Pydantic
+- **Tooling**: `uv`, Git, GitHub, Ruff, VS Code
+
+---
+
+### Connect
+- **GitHub**: [@ByAashik](https://github.com/ByAashik)
+- **LinkedIn**: [Aashik Pandit](https://www.linkedin.com/in/aashikml/)
+- **X (Twitter)**: [@TheAashikML](https://x.com/TheAashikML)
